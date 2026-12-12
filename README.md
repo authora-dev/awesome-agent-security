@@ -42,6 +42,7 @@ As AI agents move from demos to production, securing them becomes critical. This
 - [Casbin](https://casbin.org) - Authorization library supporting ACL, RBAC, ABAC models. Implementations in Go, Java, Node.js, Python.
 - [OpenFGA](https://openfga.dev) - Fine-grained authorization inspired by Google Zanzibar. Good for relationship-based agent permissions.
 - [Cerbos](https://cerbos.dev) - Access control with YAML policies. API-first, self-hosted.
+- [Interpose](https://github.com/MedusaCloud/interpose-agent) - Credential interposition for untrusted AI agents. The agent holds only `secret://` references; a local broker injects the real keys into requests its policy allows.
 
 ## Agent Coordination
 
