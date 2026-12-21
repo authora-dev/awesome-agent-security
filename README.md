@@ -37,6 +37,7 @@ As AI agents move from demos to production, securing them becomes critical. This
 
 *Frameworks for controlling what AI agents can do.*
 
+- [AIGov Core](https://github.com/AIGovDev/aigov-core) - Self-hosted runtime for checking configured authorization rules and recording evidence for agent actions.
 - [OPA (Open Policy Agent)](https://openpolicyagent.org) - General-purpose policy engine using Rego language. Widely used for infrastructure policy, adaptable for agent authorization.
 - [Cedar](https://www.cedarpolicy.com) - Policy language by AWS for fine-grained authorization. Used in Amazon Verified Permissions.
 - [Casbin](https://casbin.org) - Authorization library supporting ACL, RBAC, ABAC models. Implementations in Go, Java, Node.js, Python.
